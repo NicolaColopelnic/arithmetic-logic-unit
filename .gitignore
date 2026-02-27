@@ -1,0 +1,25 @@
+# ==============================
+# Vivado Auto-Generated Files
+# ==============================
+
+# Project generated folders
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+Xil/
+
+# Log files
+*.log
+*.jou
+vivado_*.backup.*
+
+# Simulation outputs
+*.wdb
+*.vcd
+*.str
+
+# OS junk
+.DS_Store
+Thumbs.db
