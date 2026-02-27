@@ -5,11 +5,12 @@ The system supports arithmetic, logical, multiplication, and division operations
 
 ## Supported operations
 
-Arithmetic: Addition, Subtraction, Increment, Decrement, Negation
+Arithmetic: Addition, Subtraction, Increment, Decrement, Negation.
 
-Logical: AND, OR, NOT, Bitwise Left Rotation, Bitwise Right Rotation
+Logical: AND, OR, NOT, Bitwise Left Rotation, Bitwise Right Rotation.
 
-Advanced Operations: Multiplication, Division
+Advanced Operations: Multiplication, Division.
+
 
 Multiplication and division are implemented as multi-cycle circuits controlled by a Finite State Machine.
 
